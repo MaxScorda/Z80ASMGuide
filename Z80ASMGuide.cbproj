@@ -1,0 +1,132 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}</ProjectGuid>
+        <ProjectVersion>16.1</ProjectVersion>
+        <FrameworkType>VCL</FrameworkType>
+        <MainSource>Z80ASMGuide.cpp</MainSource>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Debug</Config>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>1</TargetedPlatforms>
+        <AppType>Application</AppType>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win32)'!=''">
+        <Cfg_1_Win32>true</Cfg_1_Win32>
+        <LinkPackageImports>rtl.bpi;vcl.bpi;vclx.bpi;dbrtl.bpi;adortl.bpi;vcldb.bpi</LinkPackageImports>
+        <RuntimePackages>rtl;vcl;vclx;dbrtl;adortl;vcldb</RuntimePackages>
+        <LinkPackageStatics></LinkPackageStatics>
+        <DCC_UsePackage>rtl;vcl;vclx;dbrtl;adortl;vcldb</DCC_UsePackage>
+        <ILINK_LibraryPath>$(BDSLIB)\$(Platform)\release;$(BDSLIB)\$(Platform)\debug;$(ILINK_LibraryPath)</ILINK_LibraryPath>
+
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <DCC_Namespace>System;Xml;Data;Datasnap;Web;Soap;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;$(DCC_Namespace)</DCC_Namespace>
+        <SanitizedProjectName>Z80ASMGuide</SanitizedProjectName>
+        <Icon_MainIcon>Graphics\Z80ASMGuide.ico</Icon_MainIcon>
+        <VerInfo_Locale>1040</VerInfo_Locale>
+        <VerInfo_Keys>CompanyName=;FileDescription=Z80 Assembler Guide;FileVersion=1.0.0.0;InternalName=Z80ASMGuide;LegalCopyright=;LegalTrademarks=;OriginalFilename=Z80ASMGuide.exe;ProductName=Z80ASMGuide;ProductVersion=1.0.0.0;Comments=Help program for Z80 Assembler</VerInfo_Keys>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win32)'!=''">
+        <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
+        <BT_BuildType>Debug</BT_BuildType>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <Icon_MainIcon>Graphics\Z80ASMGuide.ico</Icon_MainIcon>
+        <AllPackageLibs>rtl;vcl;vclx;vclimg;dbrtl;adortl;vcldb;$(AllPackageLibs)</AllPackageLibs>
+        <RuntimePackages>rtl;vcl;vclx;vclimg;dbrtl;adortl;vcldb</RuntimePackages>
+        <LinkPackageStatics></LinkPackageStatics>
+        <UsingDelphiRTL>true</UsingDelphiRTL>
+        <DCC_UsePackage>rtl;vcl;vclx;vclimg;dbrtl;adortl;vcldb;$(DCC_UsePackage)</DCC_UsePackage>
+        <ILINK_LibraryPath>$(BDSLIB)\$(PLATFORM)\release;$(ILINK_LibraryPath)</ILINK_LibraryPath>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+        <DCC_DebugDCUs>true</DCC_DebugDCUs>
+        <DCC_Optimize>false</DCC_Optimize>
+        <DCC_GenerateStackFrames>true</DCC_GenerateStackFrames>
+        <DCC_DebugInfoInExe>true</DCC_DebugInfoInExe>
+        <DCC_RemoteDebug>true</DCC_RemoteDebug>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
+        <DCC_RemoteDebug>false</DCC_RemoteDebug>
+        <AppEnableRuntimeThemes>true</AppEnableRuntimeThemes>
+        <IntermediateOutputDir>Intermediate\$(Platform)\$(Config)</IntermediateOutputDir>
+        <DCC_ExeOutput>.\</DCC_ExeOutput>
+        <DCC_DcuOutput>Intermediate\$(Platform)\$(Config)</DCC_DcuOutput>
+        <DCC_ObjOutput>Intermediate\$(Platform)\$(Config)</DCC_ObjOutput>
+        <FinalOutputDir>.\</FinalOutputDir>
+    </PropertyGroup>
+    <ItemGroup>
+        <CppCompile Include="Z80ASMGuide.cpp">
+            <BuildOrder>0</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Main.cpp">
+            <Form>FormMain</Form>
+            <FormType>dfm</FormType>
+            <DependentOn>Main.h</DependentOn>
+            <BuildOrder>1</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="Functions.cpp">
+            <Form>dmFunctions</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+            <DependentOn>Functions.h</DependentOn>
+            <BuildOrder>2</BuildOrder>
+        </CppCompile>
+        <CppCompile Include="LogTxt.cpp">
+            <DependentOn>LogTxt.h</DependentOn>
+            <BuildOrder>3</BuildOrder>
+        </CppCompile>
+        <PCHCompile Include="Z80ASMGuidePCH1.h">
+            <BuildOrder>4</BuildOrder>
+            <PCH>true</PCH>
+        </PCHCompile>
+        <FormResources Include="Main.dfm"/>
+        <FormResources Include="Functions.dfm"/>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>CPlusPlusBuilder.Personality.12</Borland.Personality>
+        <Borland.ProjectType>VCLApplication</Borland.ProjectType>
+        <BorlandProject>
+            <CPlusPlusBuilder.Personality>
+                <Source>
+                    <Source Name="MainSource">Z80ASMGuide.cpp</Source>
+                </Source>
+                <ProjectProperties>
+                    <ProjectProperties Name="AutoShowDeps">False</ProjectProperties>
+                    <ProjectProperties Name="ManagePaths">True</ProjectProperties>
+                    <ProjectProperties Name="VerifyPackages">True</ProjectProperties>
+                </ProjectProperties>
+            </CPlusPlusBuilder.Personality>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+            </Platforms>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Cpp.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Cpp.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+</Project>
