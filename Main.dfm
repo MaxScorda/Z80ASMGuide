@@ -1,9 +1,10 @@
 object FormMain: TFormMain
   Left = 200
   Top = 100
+  BorderStyle = bsDialog
   Caption = 'Z80ASMGuide - Z80 Assembler Help'
-  ClientHeight = 640
-  ClientWidth = 1000
+  ClientHeight = 650
+  ClientWidth = 1010
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -19,15 +20,16 @@ object FormMain: TFormMain
   object pnTop: TPanel
     Left = 0
     Top = 0
-    Width = 1000
+    Width = 1010
     Height = 48
     Align = alTop
     BevelOuter = bvNone
     TabOrder = 0
+    ExplicitWidth = 1000
     object lbTitle: TLabel
       Left = 12
       Top = 14
-      Width = 180
+      Width = 172
       Height = 19
       Caption = 'Z80 Assembler Guide'
       Font.Charset = DEFAULT_CHARSET
@@ -40,7 +42,7 @@ object FormMain: TFormMain
     object lbSearch: TLabel
       Left = 220
       Top = 16
-      Width = 35
+      Width = 32
       Height = 13
       Caption = 'Cerca:'
     end
@@ -101,24 +103,27 @@ object FormMain: TFormMain
       Width = 90
       Height = 25
       Caption = 'Chiudi'
+      Kind = bkClose
+      NumGlyphs = 2
       TabOrder = 5
       OnClick = BitBtnCloseClick
-      Kind = bkClose
     end
   end
   object pnMain: TPanel
     Left = 0
     Top = 48
-    Width = 1000
-    Height = 320
+    Width = 1010
+    Height = 330
     Align = alClient
     BevelOuter = bvNone
     TabOrder = 1
+    ExplicitWidth = 1000
+    ExplicitHeight = 320
     object DBGrid1: TDBGrid
       Left = 0
       Top = 0
-      Width = 1000
-      Height = 320
+      Width = 1010
+      Height = 330
       Align = alClient
       DataSource = DataSource1
       Options = [dgTitles, dgIndicator, dgColumnResize, dgColLines, dgRowLines, dgTabs, dgRowSelect, dgConfirmDelete, dgCancelOnExit, dgTitleClick, dgTitleHotTrack]
@@ -135,21 +140,18 @@ object FormMain: TFormMain
         item
           Expanded = False
           FieldName = 'Instruction'
-          Title.Caption = 'Instruction'
           Width = 130
           Visible = True
         end
         item
           Expanded = False
           FieldName = 'Opcode'
-          Title.Caption = 'Opcode'
           Width = 100
           Visible = True
         end
         item
           Expanded = False
           FieldName = 'Size'
-          Title.Caption = 'Size'
           Width = 40
           Visible = True
         end
@@ -184,7 +186,6 @@ object FormMain: TFormMain
         item
           Expanded = False
           FieldName = 'Category'
-          Title.Caption = 'Category'
           Width = 90
           Visible = True
         end>
@@ -192,12 +193,14 @@ object FormMain: TFormMain
   end
   object pnBottom: TPanel
     Left = 0
-    Top = 368
-    Width = 1000
+    Top = 378
+    Width = 1010
     Height = 244
     Align = alBottom
     BevelOuter = bvNone
     TabOrder = 2
+    ExplicitTop = 368
+    ExplicitWidth = 1000
     object gbDescription: TGroupBox
       Left = 0
       Top = 0
@@ -221,20 +224,22 @@ object FormMain: TFormMain
         ReadOnly = True
         ScrollBars = ssVertical
         TabOrder = 0
+        Zoom = 100
       end
     end
     object gbUsage: TGroupBox
       Left = 620
       Top = 0
-      Width = 380
+      Width = 390
       Height = 244
       Align = alClient
       Caption = 'Uso ed esempi'
       TabOrder = 1
+      ExplicitWidth = 380
       object reUsage: TRichEdit
         Left = 2
         Top = 15
-        Width = 376
+        Width = 386
         Height = 227
         Align = alClient
         Font.Charset = ANSI_CHARSET
@@ -246,13 +251,15 @@ object FormMain: TFormMain
         ReadOnly = True
         ScrollBars = ssVertical
         TabOrder = 0
+        Zoom = 100
+        ExplicitWidth = 376
       end
     end
   end
   object StatusBar1: TStatusBar
     Left = 0
-    Top = 612
-    Width = 1000
+    Top = 622
+    Width = 1010
     Height = 28
     Panels = <
       item
@@ -267,6 +274,8 @@ object FormMain: TFormMain
       item
         Width = 220
       end>
+    ExplicitTop = 612
+    ExplicitWidth = 1000
   end
   object MainTimer: TTimer
     Enabled = False

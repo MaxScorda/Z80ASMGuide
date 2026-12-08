@@ -144,6 +144,7 @@ void TFormMain::LoadInstructions(AnsiString filter)
 void TFormMain::ShowCurrentRecord()
 {
 	TADOQuery *q = dmFunctions->QueryInstructions;
+	AnsiString desc, uso, cat;
 
 	reDescription->Clear();
 	reUsage->Clear();
@@ -152,26 +153,46 @@ void TFormMain::ShowCurrentRecord()
 		return;
 
 	try {
-		// Descrizione completa
-		dmFunctions->FormatOut(reDescription, q->FieldByName("Instruction")->AsString + "\r\n\r\n", true, 12, clNavy);
-		dmFunctions->FormatOut(reDescription, "Opcode: " + q->FieldByName("Opcode")->AsString + "\r\n", true, 10, 0);
-		dmFunctions->FormatOut(reDescription, "Size: " + q->FieldByName("Size")->AsString + " byte(s)\r\n", false, 10, 0);
-		dmFunctions->FormatOut(reDescription, "Timing Z80: " + q->FieldByName("TimingZ80")->AsString +
-			"  |  Z80+M1: " + q->FieldByName("TimingZ80M1")->AsString + "\r\n", false, 10, 0);
-		dmFunctions->FormatOut(reDescription, "Timing R800: " + q->FieldByName("TimingR800")->AsString +
-			"  |  R800+wait: " + q->FieldByName("TimingR800Wait")->AsString + "\r\n\r\n", false, 10, 0);
-		dmFunctions->FormatOut(reDescription, q->FieldByName("Description")->AsString, false, 10, 0);
+		desc = q->FieldByName("Description")->AsString.Trim();
+		uso = q->FieldByName("UsageExamples")->AsString.Trim();
+		try { cat = q->FieldByName("Category")->AsString.Trim(); } catch (...) { cat = ""; }
 
-		// Uso ed esempi
-		dmFunctions->FormatOut(reUsage, "Uso e esempi\r\n\r\n", true, 11, clMaroon);
-		dmFunctions->FormatOut(reUsage, q->FieldByName("UsageExamples")->AsString, false, 10, 0);
+		dmFunctions->FormatOut(reDescription, q->FieldByName("Instruction")->AsString + "\r\n", true, 12, clNavy);
+		if (cat != "")
+			dmFunctions->FormatOut(reDescription, "Categoria: " + cat + "\r\n", false, 10, clGray);
+		dmFunctions->FormatOut(reDescription, "\r\n", false, 10, 0);
+
+		dmFunctions->FormatOut(reDescription, "Opcode:  " + q->FieldByName("Opcode")->AsString + "\r\n", true, 10, 0);
+		dmFunctions->FormatOut(reDescription, "Size:    " + q->FieldByName("Size")->AsString + " byte(s)\r\n", false, 10, 0);
+		dmFunctions->FormatOut(reDescription, "Timing:\r\n", true, 10, 0);
+		dmFunctions->FormatOut(reDescription,
+			"  Z80      = " + q->FieldByName("TimingZ80")->AsString + " T\r\n"
+			"  Z80+M1   = " + q->FieldByName("TimingZ80M1")->AsString + " T\r\n"
+			"  R800     = " + q->FieldByName("TimingR800")->AsString + " T\r\n"
+			"  R800+w   = " + q->FieldByName("TimingR800Wait")->AsString + " T\r\n\r\n", false, 10, 0);
+
+		dmFunctions->FormatOut(reDescription, "Descrizione\r\n", true, 11, clNavy);
+		if (desc == "")
+			desc = "Nessuna descrizione dettagliata in archivio per questa variante.";
+		dmFunctions->FormatOut(reDescription, desc + "\r\n", false, 10, 0);
+
+		dmFunctions->FormatOut(reUsage, "Uso ed esempi\r\n\r\n", true, 11, clMaroon);
+		if (uso == "")
+			uso = q->FieldByName("Instruction")->AsString +
+				  "\r\n\r\n(Esempio non presente: usa la sintassi mostrata in Opcode.)";
+		dmFunctions->FormatOut(reUsage, uso + "\r\n", false, 10, 0);
+
+		dmFunctions->FormatOut(reUsage, "\r\nNote timing\r\n", true, 10, clMaroon);
+		dmFunctions->FormatOut(reUsage,
+			"Valori tipo 17/10 = cicli se condizione vera / se falsa.\r\n"
+			"M1 = ciclo di fetch opcode aggiuntivo tipico Z80.\r\n"
+			"R800 = processore MSX turbo (timing diversi).\r\n", false, 9, 0);
 	}
 	catch (Exception &e) {
 		LogTxt("Errore ShowCurrentRecord: %s", e.Message.c_str());
 	}
 }
 
-// ---------------------------------------------------------------------------
 void __fastcall TFormMain::DBGrid1CellClick(TColumn *Column)
 {
 	ShowCurrentRecord();
