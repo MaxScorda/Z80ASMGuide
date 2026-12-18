@@ -30,7 +30,7 @@
         <Base>true</Base>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Base)'!=''">
-        <AllPackageLibs>vcl.lib;rtl.lib;dbrtl.lib;vcldb.lib</AllPackageLibs>
+        <AllPackageLibs>vcl.lib;rtl.lib</AllPackageLibs>
         <DCC_Namespace>System;Xml;Data;Datasnap;Web;Soap;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;$(DCC_Namespace)</DCC_Namespace>
         <SanitizedProjectName>Z80ASMGuide</SanitizedProjectName>
         <Icon_MainIcon>Graphics\Z80ASMGuide.ico</Icon_MainIcon>
@@ -43,10 +43,10 @@
         <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
         <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
         <Icon_MainIcon>Graphics\Z80ASMGuide.ico</Icon_MainIcon>
-        <AllPackageLibs>rtl;vcl;vclx;vclimg;dbrtl;adortl;vcldb;$(AllPackageLibs)</AllPackageLibs>
-        <RuntimePackages>rtl;vcl;vclx;vclimg;dbrtl;adortl;vcldb</RuntimePackages>
+        <AllPackageLibs>rtl;vcl;vclx;vclimg;$(AllPackageLibs)</AllPackageLibs>
+        <RuntimePackages>rtl;vcl;vclx;vclimg</RuntimePackages>
         <UsingDelphiRTL>true</UsingDelphiRTL>
-        <DCC_UsePackage>rtl;vcl;vclx;vclimg;dbrtl;adortl;vcldb;$(DCC_UsePackage)</DCC_UsePackage>
+        <DCC_UsePackage>rtl;vcl;vclx;vclimg;$(DCC_UsePackage)</DCC_UsePackage>
         <ILINK_LibraryPath>$(BDSLIB)\$(PLATFORM)\release;$(ILINK_LibraryPath)</ILINK_LibraryPath>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Cfg_1)'!=''">
@@ -60,7 +60,7 @@
     <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
         <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
         <ILINK_LibraryPath>$(BDS)\lib\Win32\release\;$(ILINK_LibraryPath)</ILINK_LibraryPath>
-        <LinkPackageStatics>vcl.lib;rtl.lib;dbrtl.lib;vcldb.lib</LinkPackageStatics>
+        <LinkPackageStatics>vcl.lib;rtl.lib</LinkPackageStatics>
         <DCC_RemoteDebug>false</DCC_RemoteDebug>
         <AppEnableRuntimeThemes>true</AppEnableRuntimeThemes>
         <IntermediateOutputDir>Intermediate\$(Platform)\$(Config)</IntermediateOutputDir>
@@ -70,13 +70,7 @@
         <FinalOutputDir>.\</FinalOutputDir>
     </PropertyGroup>
     <ItemGroup>
-        <CppCompile Include="Functions.cpp">
-            <Form>dmFunctions</Form>
-            <FormType>dfm</FormType>
-            <DesignClass>TDataModule</DesignClass>
-            <DependentOn>Functions.h</DependentOn>
-            <BuildOrder>2</BuildOrder>
-        </CppCompile>
+        
         <CppCompile Include="LogTxt.cpp">
             <DependentOn>LogTxt.h</DependentOn>
             <BuildOrder>3</BuildOrder>
@@ -93,7 +87,7 @@
         <PCHCompile Include="Z80ASMGuidePCH1.h">
             <BuildOrder>4</BuildOrder>
         </PCHCompile>
-        <FormResources Include="Functions.dfm"/>
+        
         <FormResources Include="Main.dfm"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>

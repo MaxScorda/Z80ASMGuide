@@ -1,0 +1,5099 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Z80Instructions>
+  <Instruction>
+    <Name>LD A,n</Name>
+    <Opcode>3E n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Carica in A il valore immediato n (8 bit). Istruzione base per inizializzare l'accumulatore.</Description>
+    <UsageExamples>LD A,10h | LD A,0 | LD A,'A'</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD B,n</Name>
+    <Opcode>06 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Carica in B il valore immediato n. Spesso usato come contatore di loop.</Description>
+    <UsageExamples>LD B,10 | DJNZ Loop</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD C,n</Name>
+    <Opcode>0E n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Carica in C il valore immediato n.</Description>
+    <UsageExamples>LD C,0FEh</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD D,n</Name>
+    <Opcode>16 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Carica in D il valore immediato n.</Description>
+    <UsageExamples>LD D,00h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD E,n</Name>
+    <Opcode>1E n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Carica in E il valore immediato n.</Description>
+    <UsageExamples>LD E,80h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD H,n</Name>
+    <Opcode>26 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Carica in H il valore immediato n.</Description>
+    <UsageExamples>LD H,40h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD L,n</Name>
+    <Opcode>2E n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Carica in L il valore immediato n.</Description>
+    <UsageExamples>LD L,00h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,B</Name>
+    <Opcode>78</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro B in A. Non modifica i flag.</Description>
+    <UsageExamples>LD A,B</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,C</Name>
+    <Opcode>79</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro C in A. Non modifica i flag.</Description>
+    <UsageExamples>LD A,C</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,D</Name>
+    <Opcode>7A</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro D in A. Non modifica i flag.</Description>
+    <UsageExamples>LD A,D</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,E</Name>
+    <Opcode>7B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro E in A. Non modifica i flag.</Description>
+    <UsageExamples>LD A,E</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,H</Name>
+    <Opcode>7C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro H in A. Non modifica i flag.</Description>
+    <UsageExamples>LD A,H</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,L</Name>
+    <Opcode>7D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro L in A. Non modifica i flag.</Description>
+    <UsageExamples>LD A,L</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD B,A</Name>
+    <Opcode>47</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro A in B. Non modifica i flag.</Description>
+    <UsageExamples>LD B,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD B,C</Name>
+    <Opcode>41</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro C in B. Non modifica i flag.</Description>
+    <UsageExamples>LD B,C</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD B,D</Name>
+    <Opcode>42</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro D in B. Non modifica i flag.</Description>
+    <UsageExamples>LD B,D</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD B,E</Name>
+    <Opcode>43</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro E in B. Non modifica i flag.</Description>
+    <UsageExamples>LD B,E</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD B,H</Name>
+    <Opcode>44</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro H in B. Non modifica i flag.</Description>
+    <UsageExamples>LD B,H</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD B,L</Name>
+    <Opcode>45</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro L in B. Non modifica i flag.</Description>
+    <UsageExamples>LD B,L</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD C,A</Name>
+    <Opcode>4F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro A in C. Non modifica i flag.</Description>
+    <UsageExamples>LD C,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD C,B</Name>
+    <Opcode>48</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro B in C. Non modifica i flag.</Description>
+    <UsageExamples>LD C,B</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD C,D</Name>
+    <Opcode>4A</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro D in C. Non modifica i flag.</Description>
+    <UsageExamples>LD C,D</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD C,E</Name>
+    <Opcode>4B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro E in C. Non modifica i flag.</Description>
+    <UsageExamples>LD C,E</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD C,H</Name>
+    <Opcode>4C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro H in C. Non modifica i flag.</Description>
+    <UsageExamples>LD C,H</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD C,L</Name>
+    <Opcode>4D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro L in C. Non modifica i flag.</Description>
+    <UsageExamples>LD C,L</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD D,A</Name>
+    <Opcode>57</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro A in D. Non modifica i flag.</Description>
+    <UsageExamples>LD D,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD D,B</Name>
+    <Opcode>50</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro B in D. Non modifica i flag.</Description>
+    <UsageExamples>LD D,B</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD D,C</Name>
+    <Opcode>51</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro C in D. Non modifica i flag.</Description>
+    <UsageExamples>LD D,C</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD D,E</Name>
+    <Opcode>53</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro E in D. Non modifica i flag.</Description>
+    <UsageExamples>LD D,E</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD D,H</Name>
+    <Opcode>54</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro H in D. Non modifica i flag.</Description>
+    <UsageExamples>LD D,H</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD D,L</Name>
+    <Opcode>55</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro L in D. Non modifica i flag.</Description>
+    <UsageExamples>LD D,L</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD E,A</Name>
+    <Opcode>5F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro A in E. Non modifica i flag.</Description>
+    <UsageExamples>LD E,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD E,B</Name>
+    <Opcode>58</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro B in E. Non modifica i flag.</Description>
+    <UsageExamples>LD E,B</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD E,C</Name>
+    <Opcode>59</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro C in E. Non modifica i flag.</Description>
+    <UsageExamples>LD E,C</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD E,D</Name>
+    <Opcode>5A</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro D in E. Non modifica i flag.</Description>
+    <UsageExamples>LD E,D</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD E,H</Name>
+    <Opcode>5C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro H in E. Non modifica i flag.</Description>
+    <UsageExamples>LD E,H</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD E,L</Name>
+    <Opcode>5D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro L in E. Non modifica i flag.</Description>
+    <UsageExamples>LD E,L</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD H,A</Name>
+    <Opcode>67</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro A in H. Non modifica i flag.</Description>
+    <UsageExamples>LD H,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD H,B</Name>
+    <Opcode>60</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro B in H. Non modifica i flag.</Description>
+    <UsageExamples>LD H,B</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD H,C</Name>
+    <Opcode>61</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro C in H. Non modifica i flag.</Description>
+    <UsageExamples>LD H,C</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD H,D</Name>
+    <Opcode>62</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro D in H. Non modifica i flag.</Description>
+    <UsageExamples>LD H,D</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD H,E</Name>
+    <Opcode>63</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro E in H. Non modifica i flag.</Description>
+    <UsageExamples>LD H,E</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD H,L</Name>
+    <Opcode>65</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro L in H. Non modifica i flag.</Description>
+    <UsageExamples>LD H,L</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD L,A</Name>
+    <Opcode>6F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro A in L. Non modifica i flag.</Description>
+    <UsageExamples>LD L,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD L,B</Name>
+    <Opcode>68</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro B in L. Non modifica i flag.</Description>
+    <UsageExamples>LD L,B</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD L,C</Name>
+    <Opcode>69</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro C in L. Non modifica i flag.</Description>
+    <UsageExamples>LD L,C</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD L,D</Name>
+    <Opcode>6A</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro D in L. Non modifica i flag.</Description>
+    <UsageExamples>LD L,D</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD L,E</Name>
+    <Opcode>6B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro E in L. Non modifica i flag.</Description>
+    <UsageExamples>LD L,E</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD L,H</Name>
+    <Opcode>6C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Copia il registro H in L. Non modifica i flag.</Description>
+    <UsageExamples>LD L,H</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,(HL)</Name>
+    <Opcode>7E</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>A = byte in memoria all'indirizzo HL. Load base da memoria.</Description>
+    <UsageExamples>LD HL,Buffer | LD A,(HL) | INC HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD B,(HL)</Name>
+    <Opcode>46</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>B = (HL). Carica il registro dal byte puntato da HL.</Description>
+    <UsageExamples>LD B,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD C,(HL)</Name>
+    <Opcode>4E</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>C = (HL). Carica il registro dal byte puntato da HL.</Description>
+    <UsageExamples>LD C,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD D,(HL)</Name>
+    <Opcode>56</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>D = (HL). Carica il registro dal byte puntato da HL.</Description>
+    <UsageExamples>LD D,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD E,(HL)</Name>
+    <Opcode>5E</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>E = (HL). Carica il registro dal byte puntato da HL.</Description>
+    <UsageExamples>LD E,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD H,(HL)</Name>
+    <Opcode>66</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>H = (HL). Carica il registro dal byte puntato da HL.</Description>
+    <UsageExamples>LD H,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD L,(HL)</Name>
+    <Opcode>6E</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>L = (HL). Carica il registro dal byte puntato da HL.</Description>
+    <UsageExamples>LD L,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (HL),B</Name>
+    <Opcode>70</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(HL) = B. Scrive il registro in memoria a HL.</Description>
+    <UsageExamples>LD (HL),B</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (HL),C</Name>
+    <Opcode>71</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(HL) = C. Scrive il registro in memoria a HL.</Description>
+    <UsageExamples>LD (HL),C</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (HL),D</Name>
+    <Opcode>72</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(HL) = D. Scrive il registro in memoria a HL.</Description>
+    <UsageExamples>LD (HL),D</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (HL),E</Name>
+    <Opcode>73</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(HL) = E. Scrive il registro in memoria a HL.</Description>
+    <UsageExamples>LD (HL),E</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (HL),H</Name>
+    <Opcode>74</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(HL) = H. Scrive il registro in memoria a HL.</Description>
+    <UsageExamples>LD (HL),H</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (HL),L</Name>
+    <Opcode>75</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(HL) = L. Scrive il registro in memoria a HL.</Description>
+    <UsageExamples>LD (HL),L</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (HL),A</Name>
+    <Opcode>77</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(HL) = A. Scrive il registro in memoria a HL.</Description>
+    <UsageExamples>LD (HL),A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (HL),n</Name>
+    <Opcode>36 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Scrive il valore immediato n in (HL).</Description>
+    <UsageExamples>LD HL,Scr | LD (HL),20h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,(BC)</Name>
+    <Opcode>0A</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>A = (BC). Carica A dall'indirizzo in BC.</Description>
+    <UsageExamples>LD A,(BC)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,(DE)</Name>
+    <Opcode>1A</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>A = (DE).</Description>
+    <UsageExamples>LD A,(DE)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (BC),A</Name>
+    <Opcode>02</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(BC) = A.</Description>
+    <UsageExamples>LD (BC),A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (DE),A</Name>
+    <Opcode>12</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(DE) = A.</Description>
+    <UsageExamples>LD (DE),A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,(NN)</Name>
+    <Opcode>3A nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>13</TimingZ80>
+    <TimingZ80M1>14</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>A = byte all'indirizzo assoluto NN (little-endian nel codice).</Description>
+    <UsageExamples>LD A,(Status) | LD A,(4000h)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (NN),A</Name>
+    <Opcode>32 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>13</TimingZ80>
+    <TimingZ80M1>14</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Scrive A all'indirizzo assoluto NN.</Description>
+    <UsageExamples>LD A,1 | LD (Flag),A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,(IX+o)</Name>
+    <Opcode>DD 7E o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>A = (IX+offset). Indirizzamento indicizzato, offset signed 8 bit.</Description>
+    <UsageExamples>LD A,(IX+0) | LD A,(IX+5)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,(IY+o)</Name>
+    <Opcode>FD 7E o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>A = (IY+offset).</Description>
+    <UsageExamples>LD A,(IY-1)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (IX+o),A</Name>
+    <Opcode>DD 77 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(IX+o) = A.</Description>
+    <UsageExamples>LD (IX+2),A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (IY+o),A</Name>
+    <Opcode>FD 77 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(IY+o) = A.</Description>
+    <UsageExamples>LD (IY+0),A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (IX+o),n</Name>
+    <Opcode>DD 36 o n</Opcode>
+    <Size>4</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(IX+o) = n.</Description>
+    <UsageExamples>LD (IX+3),0</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (IY+o),n</Name>
+    <Opcode>FD 36 o n</Opcode>
+    <Size>4</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>(IY+o) = n.</Description>
+    <UsageExamples>LD (IY+1),0FFh</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,I</Name>
+    <Opcode>ED 57</Opcode>
+    <Size>2</Size>
+    <TimingZ80>9</TimingZ80>
+    <TimingZ80M1>10</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>A = registro I (pagina vettori interrupt). P/V = IFF2 (interrupt abilitati?).</Description>
+    <UsageExamples>LD A,I | JP PO,IntOff</UsageExamples>
+    <FlagsAffected>SZHPPN0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD A,R</Name>
+    <Opcode>ED 5F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>9</TimingZ80>
+    <TimingZ80M1>10</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>A = registro R (refresh). P/V = IFF2.</Description>
+    <UsageExamples>LD A,R</UsageExamples>
+    <FlagsAffected>SZHPPN0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD I,A</Name>
+    <Opcode>ED 47</Opcode>
+    <Size>2</Size>
+    <TimingZ80>9</TimingZ80>
+    <TimingZ80M1>10</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>I = A. Imposta pagina vettori per interrupt mode 2.</Description>
+    <UsageExamples>LD A,high Vect | LD I,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD R,A</Name>
+    <Opcode>ED 4F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>9</TimingZ80>
+    <TimingZ80M1>10</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>R = A.</Description>
+    <UsageExamples>LD R,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD HL,NN</Name>
+    <Opcode>21 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>HL = costante 16 bit NN (little-endian).</Description>
+    <UsageExamples>LD HL,4000h | LD HL,Buffer</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD BC,NN</Name>
+    <Opcode>01 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>BC = immediato 16 bit NN.</Description>
+    <UsageExamples>LD BC,256</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD DE,NN</Name>
+    <Opcode>11 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>DE = immediato 16 bit NN.</Description>
+    <UsageExamples>LD DE,Source</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD SP,NN</Name>
+    <Opcode>31 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>SP = NN. Inizializza lo stack.</Description>
+    <UsageExamples>LD SP,0FFFFh</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD IX,NN</Name>
+    <Opcode>DD 21 nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>14</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>IX = NN.</Description>
+    <UsageExamples>LD IX,Table</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD IY,NN</Name>
+    <Opcode>FD 21 nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>14</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>IY = NN.</Description>
+    <UsageExamples>LD IY,Sprite</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD HL,(NN)</Name>
+    <Opcode>2A nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>16</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>HL = word (16 bit) letta da indirizzo NN.</Description>
+    <UsageExamples>LD HL,(Ptr)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD BC,(NN)</Name>
+    <Opcode>ED 4B nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>BC = word a NN.</Description>
+    <UsageExamples>LD BC,(Count)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD DE,(NN)</Name>
+    <Opcode>ED 5B nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>DE = word a NN.</Description>
+    <UsageExamples>LD DE,(Src)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD SP,(NN)</Name>
+    <Opcode>ED 7B nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>SP = word a NN.</Description>
+    <UsageExamples>LD SP,(SaveSP)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD IX,(NN)</Name>
+    <Opcode>DD 2A nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>IX = word a NN.</Description>
+    <UsageExamples>LD IX,(Base)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD IY,(NN)</Name>
+    <Opcode>FD 2A nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>IY = word a NN.</Description>
+    <UsageExamples>LD IY,(Base)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (NN),HL</Name>
+    <Opcode>22 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>16</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Scrive HL (16 bit) in memoria a NN.</Description>
+    <UsageExamples>LD (Ptr),HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (NN),BC</Name>
+    <Opcode>ED 43 nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Scrive BC a NN.</Description>
+    <UsageExamples>LD (Save),BC</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (NN),DE</Name>
+    <Opcode>ED 53 nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Scrive DE a NN.</Description>
+    <UsageExamples>LD (Save),DE</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (NN),SP</Name>
+    <Opcode>ED 73 nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Scrive SP a NN.</Description>
+    <UsageExamples>LD (OldSP),SP</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (NN),IX</Name>
+    <Opcode>DD 22 nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Scrive IX a NN.</Description>
+    <UsageExamples>LD (Base),IX</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD (NN),IY</Name>
+    <Opcode>FD 22 nn</Opcode>
+    <Size>4</Size>
+    <TimingZ80>20</TimingZ80>
+    <TimingZ80M1>22</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>Scrive IY a NN.</Description>
+    <UsageExamples>LD (Base),IY</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD SP,HL</Name>
+    <Opcode>F9</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>SP = HL. Imposta stack da HL.</Description>
+    <UsageExamples>LD HL,StackTop | LD SP,HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD SP,IX</Name>
+    <Opcode>DD F9</Opcode>
+    <Size>2</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>SP = IX.</Description>
+    <UsageExamples>LD SP,IX</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LD SP,IY</Name>
+    <Opcode>FD F9</Opcode>
+    <Size>2</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Load</Category>
+    <Description>SP = IY.</Description>
+    <UsageExamples>LD SP,IY</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>PUSH AF</Name>
+    <Opcode>F5</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Push AF sullo stack (SP-=2). Salva registri.</Description>
+    <UsageExamples>PUSH AF | POP AF</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>POP AF</Name>
+    <Opcode>F1</Opcode>
+    <Size>1</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Pop in AF (SP+=2). Ripristina registri.</Description>
+    <UsageExamples>POP AF</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>PUSH BC</Name>
+    <Opcode>C5</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Push BC sullo stack (SP-=2). Salva registri.</Description>
+    <UsageExamples>PUSH BC | POP BC</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>POP BC</Name>
+    <Opcode>C1</Opcode>
+    <Size>1</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Pop in BC (SP+=2). Ripristina registri.</Description>
+    <UsageExamples>POP BC</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>PUSH DE</Name>
+    <Opcode>D5</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Push DE sullo stack (SP-=2). Salva registri.</Description>
+    <UsageExamples>PUSH DE | POP DE</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>POP DE</Name>
+    <Opcode>D1</Opcode>
+    <Size>1</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Pop in DE (SP+=2). Ripristina registri.</Description>
+    <UsageExamples>POP DE</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>PUSH HL</Name>
+    <Opcode>E5</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Push HL sullo stack (SP-=2). Salva registri.</Description>
+    <UsageExamples>PUSH HL | POP HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>POP HL</Name>
+    <Opcode>E1</Opcode>
+    <Size>1</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Pop in HL (SP+=2). Ripristina registri.</Description>
+    <UsageExamples>POP HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>PUSH IX</Name>
+    <Opcode>DD E5</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Push IX sullo stack.</Description>
+    <UsageExamples>PUSH IX</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>POP IX</Name>
+    <Opcode>DD E1</Opcode>
+    <Size>2</Size>
+    <TimingZ80>14</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Pop in IX.</Description>
+    <UsageExamples>POP IX</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>PUSH IY</Name>
+    <Opcode>FD E5</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Push IY sullo stack.</Description>
+    <UsageExamples>PUSH IY</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>POP IY</Name>
+    <Opcode>FD E1</Opcode>
+    <Size>2</Size>
+    <TimingZ80>14</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Stack</Category>
+    <Description>Pop in IY.</Description>
+    <UsageExamples>POP IY</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>EX DE,HL</Name>
+    <Opcode>EB</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Exchange</Category>
+    <Description>Scambia DE con HL. Utile per alternare puntatori.</Description>
+    <UsageExamples>EX DE,HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>EX AF,AF'</Name>
+    <Opcode>08</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Exchange</Category>
+    <Description>Scambia AF con AF' (banco alternativo).</Description>
+    <UsageExamples>EX AF,AF'</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>EXX</Name>
+    <Opcode>D9</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Exchange</Category>
+    <Description>Scambia BC,DE,HL con BC',DE',HL'.</Description>
+    <UsageExamples>EXX</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>EX (SP),HL</Name>
+    <Opcode>E3</Opcode>
+    <Size>1</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>20</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Exchange</Category>
+    <Description>Scambia HL con la word in cima allo stack.</Description>
+    <UsageExamples>EX (SP),HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>EX (SP),IX</Name>
+    <Opcode>DD E3</Opcode>
+    <Size>2</Size>
+    <TimingZ80>23</TimingZ80>
+    <TimingZ80M1>25</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Exchange</Category>
+    <Description>IX &lt;-&gt; (SP).</Description>
+    <UsageExamples>EX (SP),IX</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>EX (SP),IY</Name>
+    <Opcode>FD E3</Opcode>
+    <Size>2</Size>
+    <TimingZ80>23</TimingZ80>
+    <TimingZ80M1>25</TimingZ80M1>
+    <TimingR800>6</TimingR800>
+    <TimingR800Wait>8</TimingR800Wait>
+    <Category>Exchange</Category>
+    <Description>IY &lt;-&gt; (SP).</Description>
+    <UsageExamples>EX (SP),IY</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,n</Name>
+    <Opcode>C6 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + n. Somma immediato. Aggiorna C (riporto), H, P/V (overflow), S, Z.</Description>
+    <UsageExamples>LD A,10 | ADD A,5</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,(HL)</Name>
+    <Opcode>86</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + (HL). Somma il byte puntato da HL.</Description>
+    <UsageExamples>LD HL,Val | ADD A,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,(IX+o)</Name>
+    <Opcode>DD 86 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + (IX+o).</Description>
+    <UsageExamples>ADD A,(IX+1)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,(IY+o)</Name>
+    <Opcode>FD 86 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + (IY+o).</Description>
+    <UsageExamples>ADD A,(IY+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,A</Name>
+    <Opcode>87</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + A.</Description>
+    <UsageExamples>ADD A,A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,B</Name>
+    <Opcode>80</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + B.</Description>
+    <UsageExamples>ADD A,B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,C</Name>
+    <Opcode>81</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + C.</Description>
+    <UsageExamples>ADD A,C</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,D</Name>
+    <Opcode>82</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + D.</Description>
+    <UsageExamples>ADD A,D</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,E</Name>
+    <Opcode>83</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + E.</Description>
+    <UsageExamples>ADD A,E</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,H</Name>
+    <Opcode>84</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + H.</Description>
+    <UsageExamples>ADD A,H</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD A,L</Name>
+    <Opcode>85</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + L.</Description>
+    <UsageExamples>ADD A,L</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,n</Name>
+    <Opcode>CE n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + n + Carry. Per addizioni multi-byte (dopo ADD sulla parte bassa).</Description>
+    <UsageExamples>ADD A,C | LD A,(Hi) | ADC A,B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,(HL)</Name>
+    <Opcode>8E</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + (HL) + Carry. Continuazione addizione multi-precisione da memoria.</Description>
+    <UsageExamples>ADC A,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,(IX+o)</Name>
+    <Opcode>DD 8E o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + (IX+o) + C.</Description>
+    <UsageExamples>ADC A,(IX+2)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,(IY+o)</Name>
+    <Opcode>FD 8E o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + (IY+o) + C.</Description>
+    <UsageExamples>ADC A,(IY+2)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,A</Name>
+    <Opcode>8F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + A + Carry.</Description>
+    <UsageExamples>ADC A,A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,B</Name>
+    <Opcode>88</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + B + Carry.</Description>
+    <UsageExamples>ADC A,B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,C</Name>
+    <Opcode>89</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + C + Carry.</Description>
+    <UsageExamples>ADC A,C</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,D</Name>
+    <Opcode>8A</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + D + Carry.</Description>
+    <UsageExamples>ADC A,D</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,E</Name>
+    <Opcode>8B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + E + Carry.</Description>
+    <UsageExamples>ADC A,E</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,H</Name>
+    <Opcode>8C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + H + Carry.</Description>
+    <UsageExamples>ADC A,H</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC A,L</Name>
+    <Opcode>8D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A + L + Carry.</Description>
+    <UsageExamples>ADC A,L</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB n</Name>
+    <Opcode>D6 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - n. C=1 se prestito (A &lt; n unsigned).</Description>
+    <UsageExamples>LD A,10 | SUB 3</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB (HL)</Name>
+    <Opcode>96</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - (HL).</Description>
+    <UsageExamples>SUB (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB (IX+o)</Name>
+    <Opcode>DD 96 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - (IX+o).</Description>
+    <UsageExamples>SUB (IX+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB (IY+o)</Name>
+    <Opcode>FD 96 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - (IY+o).</Description>
+    <UsageExamples>SUB (IY+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB A</Name>
+    <Opcode>97</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - A.</Description>
+    <UsageExamples>SUB A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB B</Name>
+    <Opcode>90</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - B.</Description>
+    <UsageExamples>SUB B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB C</Name>
+    <Opcode>91</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - C.</Description>
+    <UsageExamples>SUB C</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB D</Name>
+    <Opcode>92</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - D.</Description>
+    <UsageExamples>SUB D</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB E</Name>
+    <Opcode>93</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - E.</Description>
+    <UsageExamples>SUB E</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB H</Name>
+    <Opcode>94</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - H.</Description>
+    <UsageExamples>SUB H</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SUB L</Name>
+    <Opcode>95</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - L.</Description>
+    <UsageExamples>SUB L</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,n</Name>
+    <Opcode>DE n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - n - Carry. Sottrazione multi-byte.</Description>
+    <UsageExamples>SBC A,0</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,(HL)</Name>
+    <Opcode>9E</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - (HL) - Carry.</Description>
+    <UsageExamples>SBC A,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,(IX+o)</Name>
+    <Opcode>DD 9E o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - (IX+o) - C.</Description>
+    <UsageExamples>SBC A,(IX+1)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,(IY+o)</Name>
+    <Opcode>FD 9E o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - (IY+o) - C.</Description>
+    <UsageExamples>SBC A,(IY+1)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,A</Name>
+    <Opcode>9F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - A - Carry.</Description>
+    <UsageExamples>SBC A,A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,B</Name>
+    <Opcode>98</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - B - Carry.</Description>
+    <UsageExamples>SBC A,B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,C</Name>
+    <Opcode>99</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - C - Carry.</Description>
+    <UsageExamples>SBC A,C</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,D</Name>
+    <Opcode>9A</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - D - Carry.</Description>
+    <UsageExamples>SBC A,D</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,E</Name>
+    <Opcode>9B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - E - Carry.</Description>
+    <UsageExamples>SBC A,E</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,H</Name>
+    <Opcode>9C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - H - Carry.</Description>
+    <UsageExamples>SBC A,H</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC A,L</Name>
+    <Opcode>9D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = A - L - Carry.</Description>
+    <UsageExamples>SBC A,L</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND n</Name>
+    <Opcode>E6 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND n. Maschera bit (es. AND 0Fh = nibble basso). C=0, H=1.</Description>
+    <UsageExamples>LD A,(Flags) | AND 01h | JR NZ,Bit0</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND (HL)</Name>
+    <Opcode>A6</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND (HL).</Description>
+    <UsageExamples>AND (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND (IX+o)</Name>
+    <Opcode>DD A6 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND (IX+o).</Description>
+    <UsageExamples>AND (IX+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND (IY+o)</Name>
+    <Opcode>FD A6 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND (IY+o).</Description>
+    <UsageExamples>AND (IY+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND A</Name>
+    <Opcode>A7</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND A.</Description>
+    <UsageExamples>AND A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND B</Name>
+    <Opcode>A0</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND B.</Description>
+    <UsageExamples>AND B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND C</Name>
+    <Opcode>A1</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND C.</Description>
+    <UsageExamples>AND C</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND D</Name>
+    <Opcode>A2</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND D.</Description>
+    <UsageExamples>AND D</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND E</Name>
+    <Opcode>A3</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND E.</Description>
+    <UsageExamples>AND E</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND H</Name>
+    <Opcode>A4</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND H.</Description>
+    <UsageExamples>AND H</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>AND L</Name>
+    <Opcode>A5</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A AND L.</Description>
+    <UsageExamples>AND L</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR n</Name>
+    <Opcode>F6 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR n. Imposta bit dove n ha 1.</Description>
+    <UsageExamples>LD A,(Val) | OR 80h</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR (HL)</Name>
+    <Opcode>B6</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR (HL).</Description>
+    <UsageExamples>OR (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR (IX+o)</Name>
+    <Opcode>DD B6 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR (IX+o).</Description>
+    <UsageExamples>OR (IX+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR (IY+o)</Name>
+    <Opcode>FD B6 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR (IY+o).</Description>
+    <UsageExamples>OR (IY+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR A</Name>
+    <Opcode>B7</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR A.</Description>
+    <UsageExamples>OR A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR B</Name>
+    <Opcode>B0</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR B.</Description>
+    <UsageExamples>OR B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR C</Name>
+    <Opcode>B1</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR C.</Description>
+    <UsageExamples>OR C</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR D</Name>
+    <Opcode>B2</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR D.</Description>
+    <UsageExamples>OR D</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR E</Name>
+    <Opcode>B3</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR E.</Description>
+    <UsageExamples>OR E</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR H</Name>
+    <Opcode>B4</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR H.</Description>
+    <UsageExamples>OR H</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OR L</Name>
+    <Opcode>B5</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A OR L.</Description>
+    <UsageExamples>OR L</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR n</Name>
+    <Opcode>EE n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR n. Inverte i bit mascherati.</Description>
+    <UsageExamples>LD A,0F0h | XOR 0FFh</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR (HL)</Name>
+    <Opcode>AE</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR (HL).</Description>
+    <UsageExamples>XOR (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR (IX+o)</Name>
+    <Opcode>DD AE o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR (IX+o).</Description>
+    <UsageExamples>XOR (IX+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR (IY+o)</Name>
+    <Opcode>FD AE o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR (IY+o).</Description>
+    <UsageExamples>XOR (IY+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR A</Name>
+    <Opcode>AF</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR A. Idioma classico: XOR A azzera A e pone Z=1 (piu' veloce di LD A,0).</Description>
+    <UsageExamples>XOR A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR B</Name>
+    <Opcode>A8</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR B.</Description>
+    <UsageExamples>XOR B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR C</Name>
+    <Opcode>A9</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR C.</Description>
+    <UsageExamples>XOR C</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR D</Name>
+    <Opcode>AA</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR D.</Description>
+    <UsageExamples>XOR D</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR E</Name>
+    <Opcode>AB</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR E.</Description>
+    <UsageExamples>XOR E</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR H</Name>
+    <Opcode>AC</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR H.</Description>
+    <UsageExamples>XOR H</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>XOR L</Name>
+    <Opcode>AD</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Logic</Category>
+    <Description>A = A XOR L.</Description>
+    <UsageExamples>XOR L</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP n</Name>
+    <Opcode>FE n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con n (calcola A-n solo per i flag). Z=1 se uguali; C=1 se A&lt;n.</Description>
+    <UsageExamples>CP 0Dh | JR Z,IsCR</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP (HL)</Name>
+    <Opcode>BE</Opcode>
+    <Size>1</Size>
+    <TimingZ80>7</TimingZ80>
+    <TimingZ80M1>8</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con (HL) senza modificare A.</Description>
+    <UsageExamples>LD HL,Key | LD A,1Bh | CP (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP (IX+o)</Name>
+    <Opcode>DD BE o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con (IX+o).</Description>
+    <UsageExamples>CP (IX+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP (IY+o)</Name>
+    <Opcode>FD BE o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>19</TimingZ80>
+    <TimingZ80M1>21</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con (IY+o).</Description>
+    <UsageExamples>CP (IY+0)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP A</Name>
+    <Opcode>BF</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con A (solo flag).</Description>
+    <UsageExamples>CP A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP B</Name>
+    <Opcode>B8</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con B (solo flag).</Description>
+    <UsageExamples>CP B</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP C</Name>
+    <Opcode>B9</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con C (solo flag).</Description>
+    <UsageExamples>CP C</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP D</Name>
+    <Opcode>BA</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con D (solo flag).</Description>
+    <UsageExamples>CP D</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP E</Name>
+    <Opcode>BB</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con E (solo flag).</Description>
+    <UsageExamples>CP E</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP H</Name>
+    <Opcode>BC</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con H (solo flag).</Description>
+    <UsageExamples>CP H</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CP L</Name>
+    <Opcode>BD</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Confronta A con L (solo flag).</Description>
+    <UsageExamples>CP L</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC A</Name>
+    <Opcode>3C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Incrementa A di 1. Non modifica il flag Carry.</Description>
+    <UsageExamples>INC A</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC A</Name>
+    <Opcode>3D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Decrementa A di 1. Non modifica Carry. Z=1 se risultato 0.</Description>
+    <UsageExamples>DEC A</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC B</Name>
+    <Opcode>04</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Incrementa B di 1. Non modifica il flag Carry.</Description>
+    <UsageExamples>INC B</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC B</Name>
+    <Opcode>05</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Decrementa B di 1. Non modifica Carry. Z=1 se risultato 0.</Description>
+    <UsageExamples>DEC B</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC C</Name>
+    <Opcode>0C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Incrementa C di 1. Non modifica il flag Carry.</Description>
+    <UsageExamples>INC C</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC C</Name>
+    <Opcode>0D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Decrementa C di 1. Non modifica Carry. Z=1 se risultato 0.</Description>
+    <UsageExamples>DEC C</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC D</Name>
+    <Opcode>14</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Incrementa D di 1. Non modifica il flag Carry.</Description>
+    <UsageExamples>INC D</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC D</Name>
+    <Opcode>15</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Decrementa D di 1. Non modifica Carry. Z=1 se risultato 0.</Description>
+    <UsageExamples>DEC D</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC E</Name>
+    <Opcode>1C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Incrementa E di 1. Non modifica il flag Carry.</Description>
+    <UsageExamples>INC E</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC E</Name>
+    <Opcode>1D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Decrementa E di 1. Non modifica Carry. Z=1 se risultato 0.</Description>
+    <UsageExamples>DEC E</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC H</Name>
+    <Opcode>24</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Incrementa H di 1. Non modifica il flag Carry.</Description>
+    <UsageExamples>INC H</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC H</Name>
+    <Opcode>25</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Decrementa H di 1. Non modifica Carry. Z=1 se risultato 0.</Description>
+    <UsageExamples>DEC H</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC L</Name>
+    <Opcode>2C</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Incrementa L di 1. Non modifica il flag Carry.</Description>
+    <UsageExamples>INC L</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC L</Name>
+    <Opcode>2D</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Decrementa L di 1. Non modifica Carry. Z=1 se risultato 0.</Description>
+    <UsageExamples>DEC L</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC (HL)</Name>
+    <Opcode>34</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>(HL)=(HL)+1. Incrementa il byte in memoria.</Description>
+    <UsageExamples>INC (HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC (HL)</Name>
+    <Opcode>35</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>(HL)=(HL)-1.</Description>
+    <UsageExamples>DEC (HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC (IX+o)</Name>
+    <Opcode>DD 34 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>23</TimingZ80>
+    <TimingZ80M1>25</TimingZ80M1>
+    <TimingR800>7</TimingR800>
+    <TimingR800Wait>10</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>(IX+o)=(IX+o)+1.</Description>
+    <UsageExamples>INC (IX+2)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC (IX+o)</Name>
+    <Opcode>DD 35 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>23</TimingZ80>
+    <TimingZ80M1>25</TimingZ80M1>
+    <TimingR800>7</TimingR800>
+    <TimingR800Wait>10</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>(IX+o)=(IX+o)-1.</Description>
+    <UsageExamples>DEC (IX+2)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC (IY+o)</Name>
+    <Opcode>FD 34 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>23</TimingZ80>
+    <TimingZ80M1>25</TimingZ80M1>
+    <TimingR800>7</TimingR800>
+    <TimingR800Wait>10</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>(IY+o)=(IY+o)+1.</Description>
+    <UsageExamples>INC (IY+0)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC (IY+o)</Name>
+    <Opcode>FD 35 o</Opcode>
+    <Size>3</Size>
+    <TimingZ80>23</TimingZ80>
+    <TimingZ80M1>25</TimingZ80M1>
+    <TimingR800>7</TimingR800>
+    <TimingR800Wait>10</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>(IY+o)=(IY+o)-1.</Description>
+    <UsageExamples>DEC (IY+0)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD HL,BC</Name>
+    <Opcode>09</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL + BC. Addizione 16 bit. Aggiorna H e C; non tocca S,Z.</Description>
+    <UsageExamples>LD HL,1000h | LD BC,20h | ADD HL,BC</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD HL,DE</Name>
+    <Opcode>19</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL + DE.</Description>
+    <UsageExamples>ADD HL,DE</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD HL,HL</Name>
+    <Opcode>29</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL + HL (shift left di 1).</Description>
+    <UsageExamples>ADD HL,HL</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD HL,SP</Name>
+    <Opcode>39</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL + SP.</Description>
+    <UsageExamples>ADD HL,SP</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC HL,BC</Name>
+    <Opcode>ED 4A</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL + BC + C. Addizione 16 bit con carry.</Description>
+    <UsageExamples>ADC HL,BC</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC HL,DE</Name>
+    <Opcode>ED 5A</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL + DE + C.</Description>
+    <UsageExamples>ADC HL,DE</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC HL,HL</Name>
+    <Opcode>ED 6A</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL + HL + C.</Description>
+    <UsageExamples>ADC HL,HL</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADC HL,SP</Name>
+    <Opcode>ED 7A</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL + SP + C.</Description>
+    <UsageExamples>ADC HL,SP</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC HL,BC</Name>
+    <Opcode>ED 42</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL - BC - C. Sottrazione 16 bit con prestito.</Description>
+    <UsageExamples>OR A | SBC HL,BC</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC HL,DE</Name>
+    <Opcode>ED 52</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL - DE - Carry. Per differenze 16 bit e confronti (dopo OR A per azzerare C).</Description>
+    <UsageExamples>OR A | SBC HL,DE | JR Z,Equal | JR C,Less</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC HL,HL</Name>
+    <Opcode>ED 62</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL - HL - C. Con C=0 azzera HL (trucco: OR A / SBC HL,HL).</Description>
+    <UsageExamples>OR A | SBC HL,HL</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SBC HL,SP</Name>
+    <Opcode>ED 72</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL - SP - C.</Description>
+    <UsageExamples>SBC HL,SP</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD IX,BC</Name>
+    <Opcode>DD 09</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IX = IX + BC.</Description>
+    <UsageExamples>ADD IX,BC</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD IX,DE</Name>
+    <Opcode>DD 19</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IX = IX + DE.</Description>
+    <UsageExamples>ADD IX,DE</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD IX,IX</Name>
+    <Opcode>DD 29</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IX = IX + IX.</Description>
+    <UsageExamples>ADD IX,IX</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD IX,SP</Name>
+    <Opcode>DD 39</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IX = IX + SP.</Description>
+    <UsageExamples>ADD IX,SP</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD IY,BC</Name>
+    <Opcode>FD 09</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IY = IY + BC.</Description>
+    <UsageExamples>ADD IY,BC</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD IY,DE</Name>
+    <Opcode>FD 19</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IY = IY + DE.</Description>
+    <UsageExamples>ADD IY,DE</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD IY,IY</Name>
+    <Opcode>FD 29</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IY = IY + IY.</Description>
+    <UsageExamples>ADD IY,IY</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>ADD IY,SP</Name>
+    <Opcode>FD 39</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IY = IY + SP.</Description>
+    <UsageExamples>ADD IY,SP</UsageExamples>
+    <FlagsAffected>--H--NC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC BC</Name>
+    <Opcode>03</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>BC = BC+1. Flag invariati.</Description>
+    <UsageExamples>INC BC</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC BC</Name>
+    <Opcode>0B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>BC = BC-1. Flag invariati.</Description>
+    <UsageExamples>DEC BC</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC DE</Name>
+    <Opcode>13</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>DE = DE+1. Flag invariati.</Description>
+    <UsageExamples>INC DE</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC DE</Name>
+    <Opcode>1B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>DE = DE-1. Flag invariati.</Description>
+    <UsageExamples>DEC DE</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC HL</Name>
+    <Opcode>23</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL+1. Flag invariati.</Description>
+    <UsageExamples>INC HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC HL</Name>
+    <Opcode>2B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>HL = HL-1. Flag invariati.</Description>
+    <UsageExamples>DEC HL</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC SP</Name>
+    <Opcode>33</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>SP = SP+1. Flag invariati.</Description>
+    <UsageExamples>INC SP</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC SP</Name>
+    <Opcode>3B</Opcode>
+    <Size>1</Size>
+    <TimingZ80>6</TimingZ80>
+    <TimingZ80M1>7</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>SP = SP-1. Flag invariati.</Description>
+    <UsageExamples>DEC SP</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC IX</Name>
+    <Opcode>DD 23</Opcode>
+    <Size>2</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IX = IX+1.</Description>
+    <UsageExamples>INC IX</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC IX</Name>
+    <Opcode>DD 2B</Opcode>
+    <Size>2</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IX = IX-1.</Description>
+    <UsageExamples>DEC IX</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INC IY</Name>
+    <Opcode>FD 23</Opcode>
+    <Size>2</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IY = IY+1.</Description>
+    <UsageExamples>INC IY</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DEC IY</Name>
+    <Opcode>FD 2B</Opcode>
+    <Size>2</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>IY = IY-1.</Description>
+    <UsageExamples>DEC IY</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RLCA</Name>
+    <Opcode>07</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate left circular A: bit7 -&gt; C e bit0. Solo C (N=H=0) tra i flag.</Description>
+    <UsageExamples>RLCA</UsageExamples>
+    <FlagsAffected>-0 0-0C</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RRCA</Name>
+    <Opcode>0F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate right circular A: bit0 -&gt; C e bit7.</Description>
+    <UsageExamples>RRCA</UsageExamples>
+    <FlagsAffected>-0 0-0C</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RLA</Name>
+    <Opcode>17</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate left A attraverso Carry: C entra in bit0, bit7 va in C.</Description>
+    <UsageExamples>RL L | RL H</UsageExamples>
+    <FlagsAffected>-0 0-0C</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RRA</Name>
+    <Opcode>1F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate right A attraverso Carry.</Description>
+    <UsageExamples>RR H | RR L</UsageExamples>
+    <FlagsAffected>-0 0-0C</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RLC A</Name>
+    <Opcode>CB 07</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate left circular su A (prefisso CB, aggiorna anche S,Z,P).</Description>
+    <UsageExamples>RLC A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RRC A</Name>
+    <Opcode>CB 0F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate right circular su A (CB).</Description>
+    <UsageExamples>RRC A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RL A</Name>
+    <Opcode>CB 17</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate left A via C (CB).</Description>
+    <UsageExamples>RL A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RR A</Name>
+    <Opcode>CB 1F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate right A via C (CB).</Description>
+    <UsageExamples>RR A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SLA A</Name>
+    <Opcode>CB 27</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Shift left arithmetic: A&lt;&lt;1, bit0=0, C=old bit7. Moltiplica per 2.</Description>
+    <UsageExamples>SLA A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SRA A</Name>
+    <Opcode>CB 2F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Shift right arithmetic: mantiene il segno (bit7), bit0-&gt;C.</Description>
+    <UsageExamples>SRA A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SRL A</Name>
+    <Opcode>CB 3F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Shift right logical: bit7=0, bit0-&gt;C. Divide per 2 unsigned.</Description>
+    <UsageExamples>SRL A</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RLC (HL)</Name>
+    <Opcode>CB 06</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate left circular del byte (HL).</Description>
+    <UsageExamples>RLC (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RRC (HL)</Name>
+    <Opcode>CB 0E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate right circular (HL).</Description>
+    <UsageExamples>RRC (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RL (HL)</Name>
+    <Opcode>CB 16</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate left (HL) attraverso C.</Description>
+    <UsageExamples>RL (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RR (HL)</Name>
+    <Opcode>CB 1E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate right (HL) attraverso C.</Description>
+    <UsageExamples>RR (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SLA (HL)</Name>
+    <Opcode>CB 26</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Shift left arithmetic (HL).</Description>
+    <UsageExamples>SLA (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SRA (HL)</Name>
+    <Opcode>CB 2E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Shift right arithmetic (HL).</Description>
+    <UsageExamples>SRA (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SRL (HL)</Name>
+    <Opcode>CB 3E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Shift right logical (HL).</Description>
+    <UsageExamples>SRL (HL)</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RLD</Name>
+    <Opcode>ED 6F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>18</TimingZ80>
+    <TimingZ80M1>20</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate left decimal: nibble basso di A e (HL) ruotano di 4 bit (BCD).</Description>
+    <UsageExamples>RLD</UsageExamples>
+    <FlagsAffected>SZHPPN0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RRD</Name>
+    <Opcode>ED 67</Opcode>
+    <Size>2</Size>
+    <TimingZ80>18</TimingZ80>
+    <TimingZ80M1>20</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>7</TimingR800Wait>
+    <Category>Rotate</Category>
+    <Description>Rotate right decimal su A e (HL).</Description>
+    <UsageExamples>RRD</UsageExamples>
+    <FlagsAffected>SZHPPN0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 0,A</Name>
+    <Opcode>CB 47</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 0 di A. Z=1 se il bit e' 0. Non modifica A.</Description>
+    <UsageExamples>BIT 0,A | JR Z,Clear</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 0,(HL)</Name>
+    <Opcode>CB 46</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 0 di (HL). Z=1 se bit=0.</Description>
+    <UsageExamples>BIT 0,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 0,A</Name>
+    <Opcode>CB C7</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 0 di A.</Description>
+    <UsageExamples>SET 0,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 0,(HL)</Name>
+    <Opcode>CB C6</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 0 di (HL).</Description>
+    <UsageExamples>SET 0,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 0,A</Name>
+    <Opcode>CB 87</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera (mette 0) il bit 0 di A.</Description>
+    <UsageExamples>RES 0,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 0,(HL)</Name>
+    <Opcode>CB 86</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera il bit 0 di (HL).</Description>
+    <UsageExamples>RES 0,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 1,A</Name>
+    <Opcode>CB 4F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 1 di A. Z=1 se il bit e' 0. Non modifica A.</Description>
+    <UsageExamples>BIT 1,A | JR Z,Clear</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 1,(HL)</Name>
+    <Opcode>CB 4E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 1 di (HL). Z=1 se bit=0.</Description>
+    <UsageExamples>BIT 1,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 1,A</Name>
+    <Opcode>CB CF</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 1 di A.</Description>
+    <UsageExamples>SET 1,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 1,(HL)</Name>
+    <Opcode>CB CE</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 1 di (HL).</Description>
+    <UsageExamples>SET 1,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 1,A</Name>
+    <Opcode>CB 8F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera (mette 0) il bit 1 di A.</Description>
+    <UsageExamples>RES 1,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 1,(HL)</Name>
+    <Opcode>CB 8E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera il bit 1 di (HL).</Description>
+    <UsageExamples>RES 1,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 2,A</Name>
+    <Opcode>CB 57</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 2 di A. Z=1 se il bit e' 0. Non modifica A.</Description>
+    <UsageExamples>BIT 2,A | JR Z,Clear</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 2,(HL)</Name>
+    <Opcode>CB 56</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 2 di (HL). Z=1 se bit=0.</Description>
+    <UsageExamples>BIT 2,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 2,A</Name>
+    <Opcode>CB D7</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 2 di A.</Description>
+    <UsageExamples>SET 2,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 2,(HL)</Name>
+    <Opcode>CB D6</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 2 di (HL).</Description>
+    <UsageExamples>SET 2,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 2,A</Name>
+    <Opcode>CB 97</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera (mette 0) il bit 2 di A.</Description>
+    <UsageExamples>RES 2,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 2,(HL)</Name>
+    <Opcode>CB 96</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera il bit 2 di (HL).</Description>
+    <UsageExamples>RES 2,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 3,A</Name>
+    <Opcode>CB 5F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 3 di A. Z=1 se il bit e' 0. Non modifica A.</Description>
+    <UsageExamples>BIT 3,A | JR Z,Clear</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 3,(HL)</Name>
+    <Opcode>CB 5E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 3 di (HL). Z=1 se bit=0.</Description>
+    <UsageExamples>BIT 3,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 3,A</Name>
+    <Opcode>CB DF</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 3 di A.</Description>
+    <UsageExamples>SET 3,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 3,(HL)</Name>
+    <Opcode>CB DE</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 3 di (HL).</Description>
+    <UsageExamples>SET 3,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 3,A</Name>
+    <Opcode>CB 9F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera (mette 0) il bit 3 di A.</Description>
+    <UsageExamples>RES 3,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 3,(HL)</Name>
+    <Opcode>CB 9E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera il bit 3 di (HL).</Description>
+    <UsageExamples>RES 3,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 4,A</Name>
+    <Opcode>CB 67</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 4 di A. Z=1 se il bit e' 0. Non modifica A.</Description>
+    <UsageExamples>BIT 4,A | JR Z,Clear</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 4,(HL)</Name>
+    <Opcode>CB 66</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 4 di (HL). Z=1 se bit=0.</Description>
+    <UsageExamples>BIT 4,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 4,A</Name>
+    <Opcode>CB E7</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 4 di A.</Description>
+    <UsageExamples>SET 4,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 4,(HL)</Name>
+    <Opcode>CB E6</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 4 di (HL).</Description>
+    <UsageExamples>SET 4,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 4,A</Name>
+    <Opcode>CB A7</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera (mette 0) il bit 4 di A.</Description>
+    <UsageExamples>RES 4,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 4,(HL)</Name>
+    <Opcode>CB A6</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera il bit 4 di (HL).</Description>
+    <UsageExamples>RES 4,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 5,A</Name>
+    <Opcode>CB 6F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 5 di A. Z=1 se il bit e' 0. Non modifica A.</Description>
+    <UsageExamples>BIT 5,A | JR Z,Clear</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 5,(HL)</Name>
+    <Opcode>CB 6E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 5 di (HL). Z=1 se bit=0.</Description>
+    <UsageExamples>BIT 5,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 5,A</Name>
+    <Opcode>CB EF</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 5 di A.</Description>
+    <UsageExamples>SET 5,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 5,(HL)</Name>
+    <Opcode>CB EE</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 5 di (HL).</Description>
+    <UsageExamples>SET 5,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 5,A</Name>
+    <Opcode>CB AF</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera (mette 0) il bit 5 di A.</Description>
+    <UsageExamples>RES 5,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 5,(HL)</Name>
+    <Opcode>CB AE</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera il bit 5 di (HL).</Description>
+    <UsageExamples>RES 5,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 6,A</Name>
+    <Opcode>CB 77</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 6 di A. Z=1 se il bit e' 0. Non modifica A.</Description>
+    <UsageExamples>BIT 6,A | JR Z,Clear</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 6,(HL)</Name>
+    <Opcode>CB 76</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 6 di (HL). Z=1 se bit=0.</Description>
+    <UsageExamples>BIT 6,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 6,A</Name>
+    <Opcode>CB F7</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 6 di A.</Description>
+    <UsageExamples>SET 6,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 6,(HL)</Name>
+    <Opcode>CB F6</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 6 di (HL).</Description>
+    <UsageExamples>SET 6,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 6,A</Name>
+    <Opcode>CB B7</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera (mette 0) il bit 6 di A.</Description>
+    <UsageExamples>RES 6,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 6,(HL)</Name>
+    <Opcode>CB B6</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera il bit 6 di (HL).</Description>
+    <UsageExamples>RES 6,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 7,A</Name>
+    <Opcode>CB 7F</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 7 di A. Z=1 se il bit e' 0. Non modifica A.</Description>
+    <UsageExamples>BIT 7,A | JR Z,Clear</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>BIT 7,(HL)</Name>
+    <Opcode>CB 7E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Testa il bit 7 di (HL). Z=1 se bit=0.</Description>
+    <UsageExamples>BIT 7,(HL)</UsageExamples>
+    <FlagsAffected>SZHPPN-</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 7,A</Name>
+    <Opcode>CB FF</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 7 di A.</Description>
+    <UsageExamples>SET 7,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SET 7,(HL)</Name>
+    <Opcode>CB FE</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Imposta a 1 il bit 7 di (HL).</Description>
+    <UsageExamples>SET 7,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 7,A</Name>
+    <Opcode>CB BF</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera (mette 0) il bit 7 di A.</Description>
+    <UsageExamples>RES 7,A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RES 7,(HL)</Name>
+    <Opcode>CB BE</Opcode>
+    <Size>2</Size>
+    <TimingZ80>15</TimingZ80>
+    <TimingZ80M1>16</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Bit</Category>
+    <Description>Azzera il bit 7 di (HL).</Description>
+    <UsageExamples>RES 7,(HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP NN</Name>
+    <Opcode>C3 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salto assoluto incondizionato: PC = NN.</Description>
+    <UsageExamples>JP Main | JP 0000h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP Z,NN</Name>
+    <Opcode>CA nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salta a NN solo se Z=1 (zero).</Description>
+    <UsageExamples>CP 0 | JP Z,IsZero</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP NZ,NN</Name>
+    <Opcode>C2 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salta a NN se Z=0 (non zero).</Description>
+    <UsageExamples>DEC B | JP NZ,Loop</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP C,NN</Name>
+    <Opcode>DA nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salta a NN se Carry=1.</Description>
+    <UsageExamples>JP C,Overflow</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP NC,NN</Name>
+    <Opcode>D2 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salta a NN se Carry=0.</Description>
+    <UsageExamples>JP NC,NoCarry</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP PE,NN</Name>
+    <Opcode>EA nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salta se P/V=1 (parity even / overflow).</Description>
+    <UsageExamples>JP PE,Even</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP PO,NN</Name>
+    <Opcode>E2 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salta se P/V=0.</Description>
+    <UsageExamples>JP PO,Odd</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP P,NN</Name>
+    <Opcode>F2 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salta se S=0 (positivo).</Description>
+    <UsageExamples>JP P,Positive</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP M,NN</Name>
+    <Opcode>FA nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salta se S=1 (negativo).</Description>
+    <UsageExamples>JP M,Negative</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP (HL)</Name>
+    <Opcode>E9</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>PC = HL. Salto all'indirizzo contenuto in HL.</Description>
+    <UsageExamples>LD HL,Handler | JP (HL)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP (IX)</Name>
+    <Opcode>DD E9</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>PC = IX.</Description>
+    <UsageExamples>JP (IX)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JP (IY)</Name>
+    <Opcode>FD E9</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>PC = IY.</Description>
+    <UsageExamples>JP (IY)</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JR d</Name>
+    <Opcode>18 d</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salto relativo incondizionato (displacement signed).</Description>
+    <UsageExamples>JR Skip</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JR Z,d</Name>
+    <Opcode>28 d</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12/7</TimingZ80>
+    <TimingZ80M1>13/8</TimingZ80M1>
+    <TimingR800>3/2</TimingR800>
+    <TimingR800Wait>3/2</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salto relativo se Z=1. 12T se salta, 7T se no.</Description>
+    <UsageExamples>CP 0 | JR Z,Found</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JR NZ,d</Name>
+    <Opcode>20 d</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12/7</TimingZ80>
+    <TimingZ80M1>13/8</TimingZ80M1>
+    <TimingR800>3/2</TimingR800>
+    <TimingR800Wait>3/2</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salto relativo se Z=0. Classico nei loop.</Description>
+    <UsageExamples>DEC B | JR NZ,Loop</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JR C,d</Name>
+    <Opcode>38 d</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12/7</TimingZ80>
+    <TimingZ80M1>13/8</TimingZ80M1>
+    <TimingR800>3/2</TimingR800>
+    <TimingR800Wait>3/2</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salto relativo se C=1.</Description>
+    <UsageExamples>JR C,CarrySet</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>JR NC,d</Name>
+    <Opcode>30 d</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12/7</TimingZ80>
+    <TimingZ80M1>13/8</TimingZ80M1>
+    <TimingR800>3/2</TimingR800>
+    <TimingR800Wait>3/2</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Salto relativo se C=0.</Description>
+    <UsageExamples>JR NC,NoC</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DJNZ d</Name>
+    <Opcode>10 d</Opcode>
+    <Size>2</Size>
+    <TimingZ80>13/8</TimingZ80>
+    <TimingZ80M1>14/9</TimingZ80M1>
+    <TimingR800>3/2</TimingR800>
+    <TimingR800Wait>3/2</TimingR800Wait>
+    <Category>Jump</Category>
+    <Description>Decrementa B e salta se B&lt;&gt;0. Loop contatore (non altera i flag).</Description>
+    <UsageExamples>LD B,10 | CALL Work | DJNZ Loop</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CALL NN</Name>
+    <Opcode>CD nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>17</TimingZ80>
+    <TimingZ80M1>18</TimingZ80M1>
+    <TimingR800>5</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Chiama subroutine: push PC, PC=NN. Torna con RET.</Description>
+    <UsageExamples>CALL Print | ... | RET</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CALL Z,NN</Name>
+    <Opcode>CC nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>17/10</TimingZ80>
+    <TimingZ80M1>18/11</TimingZ80M1>
+    <TimingR800>5/3</TimingR800>
+    <TimingR800Wait>5/3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call se Z=1, altrimenti no (10T).</Description>
+    <UsageExamples>CALL Z,OnZero</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CALL NZ,NN</Name>
+    <Opcode>C4 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>17/10</TimingZ80>
+    <TimingZ80M1>18/11</TimingZ80M1>
+    <TimingR800>5/3</TimingR800>
+    <TimingR800Wait>5/3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call se Z=0.</Description>
+    <UsageExamples>CALL NZ,NotZero</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CALL C,NN</Name>
+    <Opcode>DC nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>17/10</TimingZ80>
+    <TimingZ80M1>18/11</TimingZ80M1>
+    <TimingR800>5/3</TimingR800>
+    <TimingR800Wait>5/3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call se C=1.</Description>
+    <UsageExamples>CALL C,OnCarry</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CALL NC,NN</Name>
+    <Opcode>D4 nn</Opcode>
+    <Size>3</Size>
+    <TimingZ80>17/10</TimingZ80>
+    <TimingZ80M1>18/11</TimingZ80M1>
+    <TimingR800>5/3</TimingR800>
+    <TimingR800Wait>5/3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call se C=0.</Description>
+    <UsageExamples>CALL NC,NoCarry</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RET</Name>
+    <Opcode>C9</Opcode>
+    <Size>1</Size>
+    <TimingZ80>10</TimingZ80>
+    <TimingZ80M1>11</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Ritorno da subroutine: PC=(SP), SP+=2.</Description>
+    <UsageExamples>RET</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RET Z</Name>
+    <Opcode>C8</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11/5</TimingZ80>
+    <TimingZ80M1>12/6</TimingZ80M1>
+    <TimingR800>3/1</TimingR800>
+    <TimingR800Wait>3/1</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Return se Z=1.</Description>
+    <UsageExamples>CP E | RET Z</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RET NZ</Name>
+    <Opcode>C0</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11/5</TimingZ80>
+    <TimingZ80M1>12/6</TimingZ80M1>
+    <TimingR800>3/1</TimingR800>
+    <TimingR800Wait>3/1</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Return se Z=0.</Description>
+    <UsageExamples>RET NZ</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RET C</Name>
+    <Opcode>D8</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11/5</TimingZ80>
+    <TimingZ80M1>12/6</TimingZ80M1>
+    <TimingR800>3/1</TimingR800>
+    <TimingR800Wait>3/1</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Return se C=1.</Description>
+    <UsageExamples>RET C</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RET NC</Name>
+    <Opcode>D0</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11/5</TimingZ80>
+    <TimingZ80M1>12/6</TimingZ80M1>
+    <TimingR800>3/1</TimingR800>
+    <TimingR800Wait>3/1</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Return se C=0.</Description>
+    <UsageExamples>RET NC</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RETI</Name>
+    <Opcode>ED 4D</Opcode>
+    <Size>2</Size>
+    <TimingZ80>14</TimingZ80>
+    <TimingZ80M1>15</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Return from Interrupt (fine ISR).</Description>
+    <UsageExamples>RETI</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LDI</Name>
+    <Opcode>ED A0</Opcode>
+    <Size>2</Size>
+    <TimingZ80>16</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>(DE)=(HL); DE++; HL++; BC--. Una copia. P/V=0 se BC=0.</Description>
+    <UsageExamples>LDI</UsageExamples>
+    <FlagsAffected>--0H*N0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LDIR</Name>
+    <Opcode>ED B0</Opcode>
+    <Size>2</Size>
+    <TimingZ80>21/16</TimingZ80>
+    <TimingZ80M1>22/17</TimingZ80M1>
+    <TimingR800>5/4</TimingR800>
+    <TimingR800Wait>5/4</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>Copia blocco: ripete LDI finche' BC=0. HL=sorgente, DE=dest, BC=conteggio.</Description>
+    <UsageExamples>LD HL,Src | LD DE,Dst | LD BC,256 | LDIR</UsageExamples>
+    <FlagsAffected>--0H0N0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LDD</Name>
+    <Opcode>ED A8</Opcode>
+    <Size>2</Size>
+    <TimingZ80>16</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>(DE)=(HL); DE--; HL--; BC--.</Description>
+    <UsageExamples>LDD</UsageExamples>
+    <FlagsAffected>--0H*N0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>LDDR</Name>
+    <Opcode>ED B8</Opcode>
+    <Size>2</Size>
+    <TimingZ80>21/16</TimingZ80>
+    <TimingZ80M1>22/17</TimingZ80M1>
+    <TimingR800>5/4</TimingR800>
+    <TimingR800Wait>5/4</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>LDD ripetuto finche' BC=0 (copia all'indietro).</Description>
+    <UsageExamples>LDDR</UsageExamples>
+    <FlagsAffected>--0H0N0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CPI</Name>
+    <Opcode>ED A1</Opcode>
+    <Size>2</Size>
+    <TimingZ80>16</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>Confronta A con (HL); HL++; BC--. Z=1 se match.</Description>
+    <UsageExamples>CPI</UsageExamples>
+    <FlagsAffected>SZHPPN1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CPIR</Name>
+    <Opcode>ED B1</Opcode>
+    <Size>2</Size>
+    <TimingZ80>21/16</TimingZ80>
+    <TimingZ80M1>22/17</TimingZ80M1>
+    <TimingR800>5/4</TimingR800>
+    <TimingR800Wait>5/4</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>Cerca A nel blocco da HL (ripete CPI finche' match o BC=0).</Description>
+    <UsageExamples>LD HL,Buf | LD BC,Len | LD A,'X' | CPIR</UsageExamples>
+    <FlagsAffected>SZHPPN1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CPD</Name>
+    <Opcode>ED A9</Opcode>
+    <Size>2</Size>
+    <TimingZ80>16</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>4</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>Confronta A con (HL); HL--; BC--.</Description>
+    <UsageExamples>CPD</UsageExamples>
+    <FlagsAffected>SZHPPN1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CPDR</Name>
+    <Opcode>ED B9</Opcode>
+    <Size>2</Size>
+    <TimingZ80>21/16</TimingZ80>
+    <TimingZ80M1>22/17</TimingZ80M1>
+    <TimingR800>5/4</TimingR800>
+    <TimingR800Wait>5/4</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>CPD ripetuto finche' match o BC=0.</Description>
+    <UsageExamples>CPDR</UsageExamples>
+    <FlagsAffected>SZHPPN1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INI</Name>
+    <Opcode>ED A2</Opcode>
+    <Size>2</Size>
+    <TimingZ80>16</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>Input porta C -&gt; (HL); HL++; B--.</Description>
+    <UsageExamples>INI</UsageExamples>
+    <FlagsAffected>SZHPPN1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>INIR</Name>
+    <Opcode>ED B2</Opcode>
+    <Size>2</Size>
+    <TimingZ80>21/16</TimingZ80>
+    <TimingZ80M1>22/17</TimingZ80M1>
+    <TimingR800>5/4</TimingR800>
+    <TimingR800Wait>5/6</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>INI ripetuto finche' B=0.</Description>
+    <UsageExamples>INIR</UsageExamples>
+    <FlagsAffected>SZHPPN1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OUTI</Name>
+    <Opcode>ED A3</Opcode>
+    <Size>2</Size>
+    <TimingZ80>16</TimingZ80>
+    <TimingZ80M1>17</TimingZ80M1>
+    <TimingR800>4</TimingR800>
+    <TimingR800Wait>6</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>Output (HL) su porta C; HL++; B--.</Description>
+    <UsageExamples>OUTI</UsageExamples>
+    <FlagsAffected>SZHPPN1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OTIR</Name>
+    <Opcode>ED B3</Opcode>
+    <Size>2</Size>
+    <TimingZ80>21/16</TimingZ80>
+    <TimingZ80M1>22/17</TimingZ80M1>
+    <TimingR800>5/4</TimingR800>
+    <TimingR800Wait>5/6</TimingR800Wait>
+    <Category>Block</Category>
+    <Description>OUTI ripetuto finche' B=0.</Description>
+    <UsageExamples>OTIR</UsageExamples>
+    <FlagsAffected>SZHPPN1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>NOP</Name>
+    <Opcode>00</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>No Operation: non fa nulla (4T). Timing/padding.</Description>
+    <UsageExamples>NOP</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>HALT</Name>
+    <Opcode>76</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>Ferma la CPU fino a interrupt o reset. Spesso dopo EI.</Description>
+    <UsageExamples>EI | HALT</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DI</Name>
+    <Opcode>F3</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>Disable Interrupts (IFF1=IFF2=0).</Description>
+    <UsageExamples>DI | ; critico | EI</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>EI</Name>
+    <Opcode>FB</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>Enable Interrupts dopo l'istruzione successiva.</Description>
+    <UsageExamples>EI | RET</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>IM 0</Name>
+    <Opcode>ED 46</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>Interrupt Mode 0: device pone istruzione sul bus.</Description>
+    <UsageExamples>IM 0</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>IM 1</Name>
+    <Opcode>ED 56</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>Interrupt Mode 1: INT salta a 0038h.</Description>
+    <UsageExamples>IM 1</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>IM 2</Name>
+    <Opcode>ED 5E</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>Interrupt Mode 2: vettore = I*256 + byte dal device.</Description>
+    <UsageExamples>LD A,high Vect | LD I,A | IM 2</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>SCF</Name>
+    <Opcode>37</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>Set Carry Flag: C=1.</Description>
+    <UsageExamples>SCF</UsageExamples>
+    <FlagsAffected>--0 0-1</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CCF</Name>
+    <Opcode>3F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>Complement Carry: C = NOT C.</Description>
+    <UsageExamples>CCF</UsageExamples>
+    <FlagsAffected>--0 H-C</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>CPL</Name>
+    <Opcode>2F</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Control</Category>
+    <Description>A = NOT A (inverte tutti i bit).</Description>
+    <UsageExamples>CPL</UsageExamples>
+    <FlagsAffected>--1 1--</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>NEG</Name>
+    <Opcode>ED 44</Opcode>
+    <Size>2</Size>
+    <TimingZ80>8</TimingZ80>
+    <TimingZ80M1>9</TimingZ80M1>
+    <TimingR800>2</TimingR800>
+    <TimingR800Wait>2</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>A = 0-A (negazione / complemento a due).</Description>
+    <UsageExamples>NEG</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>DAA</Name>
+    <Opcode>27</Opcode>
+    <Size>1</Size>
+    <TimingZ80>4</TimingZ80>
+    <TimingZ80M1>5</TimingZ80M1>
+    <TimingR800>1</TimingR800>
+    <TimingR800Wait>1</TimingR800Wait>
+    <Category>Arithmetic</Category>
+    <Description>Decimal Adjust Accumulator dopo ADD/SUB su BCD.</Description>
+    <UsageExamples>ADD A,B | DAA</UsageExamples>
+    <FlagsAffected>SZHPPNC</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>IN A,(n)</Name>
+    <Opcode>DB n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>IO</Category>
+    <Description>A = valore letto dalla porta I/O n.</Description>
+    <UsageExamples>IN A,(0FEh)</UsageExamples>
+    <FlagsAffected>SZHPPN0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OUT (n),A</Name>
+    <Opcode>D3 n</Opcode>
+    <Size>2</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>IO</Category>
+    <Description>Scrive A sulla porta I/O n.</Description>
+    <UsageExamples>LD A,2 | OUT (0FEh),A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>IN A,(C)</Name>
+    <Opcode>ED 78</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>IO</Category>
+    <Description>A = input dalla porta il cui numero e' in BC/C.</Description>
+    <UsageExamples>LD C,Port | IN A,(C)</UsageExamples>
+    <FlagsAffected>SZHPPN0</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>OUT (C),A</Name>
+    <Opcode>ED 79</Opcode>
+    <Size>2</Size>
+    <TimingZ80>12</TimingZ80>
+    <TimingZ80M1>13</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>5</TimingR800Wait>
+    <Category>IO</Category>
+    <Description>Output A sulla porta C.</Description>
+    <UsageExamples>OUT (C),A</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RST 00h</Name>
+    <Opcode>C7</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call veloce a 00h (push PC + JP). Entry point di sistema.</Description>
+    <UsageExamples>RST 00h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RST 08h</Name>
+    <Opcode>CF</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call veloce a 08h (push PC + JP). Entry point di sistema.</Description>
+    <UsageExamples>RST 08h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RST 10h</Name>
+    <Opcode>D7</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call veloce a 10h (push PC + JP). Entry point di sistema.</Description>
+    <UsageExamples>RST 10h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RST 18h</Name>
+    <Opcode>DF</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call veloce a 18h (push PC + JP). Entry point di sistema.</Description>
+    <UsageExamples>RST 18h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RST 20h</Name>
+    <Opcode>E7</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call veloce a 20h (push PC + JP). Entry point di sistema.</Description>
+    <UsageExamples>RST 20h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RST 28h</Name>
+    <Opcode>EF</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call veloce a 28h (push PC + JP). Entry point di sistema.</Description>
+    <UsageExamples>RST 28h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RST 30h</Name>
+    <Opcode>F7</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call veloce a 30h (push PC + JP). Entry point di sistema.</Description>
+    <UsageExamples>RST 30h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+  <Instruction>
+    <Name>RST 38h</Name>
+    <Opcode>FF</Opcode>
+    <Size>1</Size>
+    <TimingZ80>11</TimingZ80>
+    <TimingZ80M1>12</TimingZ80M1>
+    <TimingR800>3</TimingR800>
+    <TimingR800Wait>3</TimingR800Wait>
+    <Category>Call</Category>
+    <Description>Call veloce a 38h (push PC + JP). Entry point di sistema.</Description>
+    <UsageExamples>RST 38h</UsageExamples>
+    <FlagsAffected>------</FlagsAffected>
+  </Instruction>
+</Z80Instructions>

@@ -1,10 +1,9 @@
 // ---------------------------------------------------------------------------
-// Z80ASMGuide - Main form
+// Z80ASMGuide - Main form (XML, no SQL, no Midas)
 // ---------------------------------------------------------------------------
-
 #ifndef MainH
 #define MainH
-// ---------------------------------------------------------------------------
+
 #include <System.Classes.hpp>
 #include <Vcl.Controls.hpp>
 #include <Vcl.StdCtrls.hpp>
@@ -12,18 +11,26 @@
 #include <Vcl.ExtCtrls.hpp>
 #include <Vcl.ComCtrls.hpp>
 #include <Vcl.Buttons.hpp>
-#include <Vcl.DBGrids.hpp>
 #include <Vcl.Grids.hpp>
-#include <Data.DB.hpp>
-#include <Data.Win.ADODB.hpp>
-#include <Vcl.DBCtrls.hpp>
-#include <ShellAPI.h>
+#include <vector>
 
-// ---------------------------------------------------------------------------
+struct TZ80Instr {
+	AnsiString Name;
+	AnsiString Opcode;
+	int Size;
+	AnsiString TimingZ80;
+	AnsiString TimingZ80M1;
+	AnsiString TimingR800;
+	AnsiString TimingR800Wait;
+	AnsiString Category;
+	AnsiString Description;
+	AnsiString UsageExamples;
+	AnsiString FlagsAffected;
+};
+
 class TFormMain : public TForm
 {
-__published: // IDE-managed Components
-
+__published:
 	TPanel *pnTop;
 	TPanel *pnMain;
 	TPanel *pnBottom;
@@ -35,7 +42,7 @@ __published: // IDE-managed Components
 	TButton *btClear;
 	TButton *btRefresh;
 	TBitBtn *BitBtnClose;
-	TDBGrid *DBGrid1;
+	TStringGrid *Grid;
 	TRichEdit *reDescription;
 	TRichEdit *reUsage;
 	TGroupBox *gbDescription;
@@ -43,7 +50,6 @@ __published: // IDE-managed Components
 	TComboBox *cbSort;
 	TLabel *lbSort;
 	TTimer *MainTimer;
-	TDataSource *DataSource1;
 
 	void __fastcall FormActivate(TObject *Sender);
 	void __fastcall FormCreate(TObject *Sender);
@@ -52,31 +58,32 @@ __published: // IDE-managed Components
 	void __fastcall btSearchClick(TObject *Sender);
 	void __fastcall btClearClick(TObject *Sender);
 	void __fastcall btRefreshClick(TObject *Sender);
-	void __fastcall DBGrid1CellClick(TColumn *Column);
-	void __fastcall DBGrid1TitleClick(TColumn *Column);
+	void __fastcall GridClick(TObject *Sender);
+	void __fastcall GridSelectCell(TObject *Sender, int ACol, int ARow, bool &CanSelect);
+	void __fastcall GridDrawCell(TObject *Sender, int ACol, int ARow, const TRect &Rect, TGridDrawState State);
+	void __fastcall edSearchChange(TObject *Sender);
 	void __fastcall edSearchKeyPress(TObject *Sender, System::WideChar &Key);
 	void __fastcall cbSortChange(TObject *Sender);
-	void __fastcall DataSource1DataChange(TObject *Sender, TField *Field);
 
-private: // User declarations
-	AnsiString CurrentSortField;
+private:
+	std::vector<TZ80Instr> All;
+	std::vector<int> View; // indices into All
+	int SortCol;
 	bool SortAsc;
-	void LoadInstructions(AnsiString filter = "");
-	void ShowCurrentRecord();
-	void ApplySort();
+	AnsiString XmlPath;
 
-public: // User declarations
+	bool LoadFromXml(AnsiString path);
+	void RebuildView(AnsiString filter);
+	void FillGrid();
+	void ShowRow(int viewIndex);
+	void FormatOut(TRichEdit *tred, AnsiString valore, bool bbold, int fontsize, TColor color);
+	AnsiString XmlTag(const AnsiString &block, const AnsiString &tag);
+	AnsiString XmlUnescape(AnsiString s);
+	void SortView();
+
+public:
 	__fastcall TFormMain(TComponent* Owner);
-
-	struct StrutturaDefault {
-		AnsiString DBSource;
-		AnsiString ConnectionString;
-		AnsiString DbPath;
-	};
-	StrutturaDefault Default;
 };
 
-// ---------------------------------------------------------------------------
 extern PACKAGE TFormMain *FormMain;
-// ---------------------------------------------------------------------------
 #endif

@@ -59,6 +59,7 @@ object FormMain: TFormMain
       Width = 150
       Height = 21
       TabOrder = 0
+      OnChange = edSearchChange
       OnKeyPress = edSearchKeyPress
     end
     object btSearch: TButton
@@ -119,76 +120,20 @@ object FormMain: TFormMain
     TabOrder = 1
     ExplicitWidth = 1000
     ExplicitHeight = 320
-    object DBGrid1: TDBGrid
+    object Grid: TStringGrid
       Left = 0
       Top = 0
       Width = 1010
-      Height = 330
+      Height = 300
       Align = alClient
-      DataSource = DataSource1
-      Options = [dgTitles, dgIndicator, dgColumnResize, dgColLines, dgRowLines, dgTabs, dgRowSelect, dgConfirmDelete, dgCancelOnExit, dgTitleClick, dgTitleHotTrack]
-      ReadOnly = True
+      ColCount = 9
+      DefaultRowHeight = 18
+      FixedCols = 0
+      Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goColSizing, goRowSelect, goThumbTracking]
       TabOrder = 0
-      TitleFont.Charset = DEFAULT_CHARSET
-      TitleFont.Color = clWindowText
-      TitleFont.Height = -11
-      TitleFont.Name = 'Tahoma'
-      TitleFont.Style = []
-      OnCellClick = DBGrid1CellClick
-      OnTitleClick = DBGrid1TitleClick
-      Columns = <
-        item
-          Expanded = False
-          FieldName = 'Instruction'
-          Width = 130
-          Visible = True
-        end
-        item
-          Expanded = False
-          FieldName = 'Opcode'
-          Width = 100
-          Visible = True
-        end
-        item
-          Expanded = False
-          FieldName = 'Size'
-          Width = 40
-          Visible = True
-        end
-        item
-          Expanded = False
-          FieldName = 'TimingZ80'
-          Title.Caption = 'T Z80'
-          Width = 55
-          Visible = True
-        end
-        item
-          Expanded = False
-          FieldName = 'TimingZ80M1'
-          Title.Caption = 'T Z80+M1'
-          Width = 65
-          Visible = True
-        end
-        item
-          Expanded = False
-          FieldName = 'TimingR800'
-          Title.Caption = 'T R800'
-          Width = 55
-          Visible = True
-        end
-        item
-          Expanded = False
-          FieldName = 'TimingR800Wait'
-          Title.Caption = 'T R800+w'
-          Width = 70
-          Visible = True
-        end
-        item
-          Expanded = False
-          FieldName = 'Category'
-          Width = 90
-          Visible = True
-        end>
+      OnClick = GridClick
+      OnDrawCell = GridDrawCell
+      OnSelectCell = GridSelectCell
     end
   end
   object pnBottom: TPanel
@@ -284,9 +229,5 @@ object FormMain: TFormMain
     Left = 40
     Top = 80
   end
-  object DataSource1: TDataSource
-    OnDataChange = DataSource1DataChange
-    Left = 120
-    Top = 80
-  end
+
 end
